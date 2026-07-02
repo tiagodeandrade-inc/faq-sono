@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ - Centro do Sono</title>
+  <style>
+    @import url('https://googleapis.com');
+    
+    * { 
+      font-family: 'Montserrat', sans-serif !important; 
+      box-sizing: border-box; 
+    }
+    body { 
+      margin: 0; 
+      padding: 0; 
+      background-color: transparent; 
+    }
+    .faq-container { 
+      max-width: 650px; 
+      margin: 10px auto; 
+      padding: 0 15px; 
+    }
+    .faq-header { 
+      text-align: center; 
+      margin-bottom: 25px; 
+    }
+    .faq-header h1 { 
+      font-size: 28px !important; 
+      color: #2c5591 !important; 
+      margin: 0 0 5px 0; 
+      font-weight: 700 !important; 
+    }
+    .faq-header h2 { 
+      font-size: 14px !important; 
+      color: #64748b !important; 
+      margin: 0; 
+      font-weight: 600 !important; 
+      text-transform: uppercase; 
+      letter-spacing: 1.5px; 
+    }
+    .accordion-item { 
+      background-color: #ffffff !important; 
+      border: 1px solid #e2e8f0 !important; 
+      border-radius: 8px !important; 
+      margin-bottom: 12px !important; 
+      overflow: hidden; 
+      box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+      transition: all 0.3s ease; 
+    }
+    .accordion-item[open] {
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      border-color: #cbd5e1 !important;
+    }
+    summary { 
+      padding: 18px 20px !important; 
+      font-size: 15px !important; 
+      font-weight: 600 !important; 
+      color: #2c5591 !important; 
+      cursor: pointer !important; 
+      list-style: none; 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center; 
+      user-select: none;
+      gap: 15px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { 
+      content: "➔"; 
+      font-size: 14px;
+      color: #2c5591;
+      transform: rotate(90deg); 
+      transition: transform 0.3s ease; 
+      flex-shrink: 0;
+    }
+    .accordion-item[open] summary::after { 
+      transform: rotate(270deg); 
+    }
+    .accordion-content { 
+      padding: 0 20px 18px 20px !important; 
+      color: #475569 !important; 
+      font-size: 14px !important; 
+      line-height: 1.6 !important; 
+      border-top: 1px solid #f1f5f9 !important; 
+    }
+    .accordion-content p { margin: 12px 0 0 0; }
+  </style>
+</head>
+<body>
+
+<div class="faq-container">
+  <div class="faq-header">
+    <h1>Dúvidas frequentes</h1>
+    <h2>Perguntas e respostas</h2>
+  </div>
+
+  <div class="accordion-container">
+    <details class="accordion-item">
+      <summary>Preciso de pedido médico para fazer o exame?</summary>
+      <div class="accordion-content"><p>Sim. O pedido médico é obrigatório para a realização dos exames descritos pelo serviço.</p></div>
+    </details>
+
+    <details class="accordion-item">
+      <summary>Qual a diferença entre a polissonografia tipo 1 e tipo 3?</summary>
+      <div class="accordion-content"><p>A polissonografia tipo 1 é realizada em ambiente hospitalar, com monitoramento mais completo. Já a tipo 3 é domiciliar, feita com equipamento portátil e indicada para casos selecionados, especialmente na investigação de apneia obstrutiva do sono.</p></div>
+    </details>
+
+    <details class="accordion-item">
+      <summary>A polissonografia domiciliar é feita em casa mesmo?</summary>
+      <div class="accordion-content"><p>Sim. O exame é realizado durante uma noite de sono em casa, com equipamento portátil entregue previamente e orientações de uso.</p></div>
+    </details>
+
+    <details class="accordion-item">
+      <summary>A sonoendoscopia atende convênio?</summary>
+      <div class="accordion-content"><p>Não. Conforme o material do serviço, a sonoendoscopia é realizada apenas de forma particular.</p></div>
+    </details>
+
+    <details class="accordion-item">
+      <summary>O TMLS atende convênio?</summary>
+      <div class="accordion-content"><p>Não. O TMLS é particular e necessita pedido médico.</p></div>
+    </details>
+
+    <details class="accordion-item">
+      <summary>Como funciona o agendamento?</summary>
+      <div class="accordion-content"><p>Após o contato pelos canais oficiais, a equipe verifica o tipo de exame solicitado, a disponibilidade, o convênio ou atendimento particular e repassa as orientações necessárias para a realização.</p></div>
+    </details>
+
+    <details class="accordion-item">
+      <summary>Quais sintomas merecem investigação?</summary>
+      <div class="accordion-content"><p>Ronco frequente, pausas na respiração durante o sono, cansaço ao acordar, sonolência excessiva durante o dia, insônia persistente e suspeita de narcolepsia ou hipersonia são sinais que podem justificar avaliação especializada.</p></div>
+    </details>
+  </div>
+</div>
+
+</body>
+</html>
